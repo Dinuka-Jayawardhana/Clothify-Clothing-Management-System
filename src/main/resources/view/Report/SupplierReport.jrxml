@@ -1,0 +1,131 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name=".jrxml" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="e138e75c-683f-410b-a0bb-3415e5dd1711">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="New Data Adapter (7)"/>
+	<query language="SQL"><![CDATA[select*from suppliers]]></query>
+	<field name="supplier_id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="supplier_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="supplier_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="suppliers"/>
+	</field>
+	<field name="name" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="name"/>
+		<property name="com.jaspersoft.studio.field.label" value="name"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="suppliers"/>
+	</field>
+	<field name="company" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="company"/>
+		<property name="com.jaspersoft.studio.field.label" value="company"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="suppliers"/>
+	</field>
+	<field name="email" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="email"/>
+		<property name="com.jaspersoft.studio.field.label" value="email"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="suppliers"/>
+	</field>
+	<field name="phone_no" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="phone_no"/>
+		<property name="com.jaspersoft.studio.field.label" value="phone_no"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="suppliers"/>
+	</field>
+	<field name="items" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="items"/>
+		<property name="com.jaspersoft.studio.field.label" value="items"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="suppliers"/>
+	</field>
+	<background splitType="Stretch"/>
+	<title height="90" splitType="Stretch">
+		<element kind="rectangle" uuid="c685137b-7daf-4624-ab64-ad2563fcb92d" x="1" y="0" width="553" height="70" backcolor="#D2FACA"/>
+		<element kind="staticText" uuid="a8041172-2245-45ad-af33-da557d338f35" x="152" y="0" width="270" height="30" fontSize="22.0" bold="true">
+			<text><![CDATA[Clothify Store (PVT) Ltd.]]></text>
+		</element>
+		<element kind="staticText" uuid="e9435a97-a6cc-4150-a29d-038eae88f9b1" x="196" y="34" width="179" height="16" fontSize="12.0" bold="true">
+			<text><![CDATA[No 12 Galle Road, Panadura.]]></text>
+		</element>
+		<element kind="staticText" uuid="23679163-5142-4a8c-9c2d-db5a73d89185" x="235" y="55" width="89" height="20">
+			<text><![CDATA[TEL : 0769202319]]></text>
+		</element>
+		<element kind="textField" uuid="2937728b-06ea-4ec2-8db4-20f3951fa02d" x="470" y="4" width="84" height="16" pattern="MMMMM dd, yyyy" italic="true" bold="true">
+			<expression><![CDATA[new java.util.Date()]]></expression>
+		</element>
+		<element kind="textField" uuid="67e5fdca-d92c-4569-ab04-ed5fc3d950cb" x="470" y="34" width="84" height="16" pattern="HH:mm" italic="true" bold="true">
+			<expression><![CDATA[new java.util.Date()]]></expression>
+		</element>
+		<element kind="rectangle" uuid="e9f5d5df-f39c-4e25-822f-ba85f23f7c73" x="1" y="80" width="553" height="1" backcolor="#050505"/>
+	</title>
+	<pageHeader height="35" splitType="Stretch">
+		<element kind="rectangle" uuid="8948a189-2236-4585-b96b-876f317be46e" x="1" y="2" width="553" height="24" backcolor="#0EB51F"/>
+		<element kind="staticText" uuid="19ab1a29-6dfa-4d8b-bd20-0a63f3b93a3b" x="215" y="2" width="135" height="24" fontSize="16.0" bold="true">
+			<text><![CDATA[ Supplier Details]]></text>
+		</element>
+	</pageHeader>
+	<columnHeader height="25" splitType="Stretch">
+		<element kind="staticText" uuid="661151ff-6768-4e72-a966-8d93c8a27843" x="30" y="0" width="65" height="20" fontSize="12.0" bold="true">
+			<text><![CDATA[Supplier ID]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="751ffe18-51a3-44ef-811c-4a631e93461c"/>
+		</element>
+		<element kind="staticText" uuid="bf069071-73da-447d-8f36-cf169767e187" x="95" y="0" width="92" height="20" fontSize="12.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Name]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="44ddea4d-9994-4de4-b2fa-5102337a1620"/>
+		</element>
+		<element kind="staticText" uuid="4278467d-33ba-4762-9e01-105565b57185" x="187" y="0" width="92" height="20" fontSize="12.0" bold="true">
+			<text><![CDATA[Company]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="c9e94e50-4565-4d15-bebc-33b9ecbb8118"/>
+		</element>
+		<element kind="staticText" uuid="9b97ace0-0710-4ad5-8a2e-b8d3b2ae3f39" x="279" y="0" width="92" height="20" fontSize="12.0" bold="true">
+			<text><![CDATA[Email]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="407e9ef6-7e0e-4435-b29b-778e35682206"/>
+		</element>
+		<element kind="staticText" uuid="cf156084-1443-430b-ab2f-58f86bfed9c3" x="371" y="0" width="92" height="20" fontSize="12.0" bold="true">
+			<text><![CDATA[Phone No]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="ee7f68f0-f2fa-4b02-ae74-d52e16f8d7f2"/>
+		</element>
+		<element kind="staticText" uuid="58ce05e2-9f17-4088-9110-991bea3139ab" x="463" y="0" width="92" height="20" fontSize="12.0" bold="true">
+			<text><![CDATA[Items]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="ca32a62c-8f78-4b25-badf-9f6091df1164"/>
+		</element>
+		<element kind="staticText" uuid="be242e14-cfa7-44a4-8f03-54be6a67cea1" x="1" y="0" width="29" height="20" fontSize="12.0" bold="true">
+			<text><![CDATA[No]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="751ffe18-51a3-44ef-811c-4a631e93461c"/>
+		</element>
+	</columnHeader>
+	<detail>
+		<band height="25" splitType="Stretch">
+			<element kind="textField" uuid="44b57d71-9584-410c-97e7-fd90d6154d2c" x="30" y="1" width="65" height="20">
+				<expression><![CDATA[$F{supplier_id}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="751ffe18-51a3-44ef-811c-4a631e93461c"/>
+			</element>
+			<element kind="textField" uuid="ec02008d-2b5b-4b03-8006-a970da466114" x="95" y="1" width="92" height="20" hTextAlign="Center">
+				<expression><![CDATA[$F{name}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="44ddea4d-9994-4de4-b2fa-5102337a1620"/>
+			</element>
+			<element kind="textField" uuid="79f2fc18-b5dd-43f2-b4e0-0ea083576454" x="187" y="1" width="92" height="20">
+				<expression><![CDATA[$F{company}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="c9e94e50-4565-4d15-bebc-33b9ecbb8118"/>
+			</element>
+			<element kind="textField" uuid="d2874b4f-1477-4c9d-8273-d662aeae3601" x="279" y="1" width="92" height="20">
+				<expression><![CDATA[$F{email}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="407e9ef6-7e0e-4435-b29b-778e35682206"/>
+			</element>
+			<element kind="textField" uuid="4fca168f-830c-44a4-bfc8-c5c93563a84f" x="371" y="1" width="92" height="20">
+				<expression><![CDATA[$F{phone_no}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="ee7f68f0-f2fa-4b02-ae74-d52e16f8d7f2"/>
+			</element>
+			<element kind="textField" uuid="202b0463-74ff-4970-a433-236d8019bc9a" x="463" y="1" width="92" height="20">
+				<expression><![CDATA[$F{items}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="ca32a62c-8f78-4b25-badf-9f6091df1164"/>
+			</element>
+			<element kind="textField" uuid="893afab6-e417-4d1b-a9e0-203e4c4d9299" x="0" y="1" width="30" height="20" hTextAlign="Center">
+				<expression><![CDATA[$V{REPORT_COUNT}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="751ffe18-51a3-44ef-811c-4a631e93461c"/>
+			</element>
+		</band>
+	</detail>
+	<columnFooter height="45" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch">
+		<element kind="textField" uuid="29af2467-2160-4058-ac74-451c283142fd" x="540" y="24" width="31" height="30">
+			<expression><![CDATA[$V{PAGE_NUMBER}]]></expression>
+		</element>
+	</pageFooter>
+	<summary height="46" splitType="Stretch"/>
+</jasperReport>

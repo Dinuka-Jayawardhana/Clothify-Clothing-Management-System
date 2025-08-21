@@ -1,0 +1,169 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="OrderReport" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="29787efd-b4f6-4487-b7d2-c6f626672ac7">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="New Data Adapter (5)"/>
+	<query language="SQL"><![CDATA[select*from orders]]></query>
+	<field name="order_id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="order_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="order_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="orders"/>
+	</field>
+	<field name="date" class="java.util.Date">
+		<property name="com.jaspersoft.studio.field.name" value="date"/>
+		<property name="com.jaspersoft.studio.field.label" value="date"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="orders"/>
+	</field>
+	<field name="time" class="java.sql.Timestamp">
+		<property name="com.jaspersoft.studio.field.name" value="time"/>
+		<property name="com.jaspersoft.studio.field.label" value="time"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="orders"/>
+	</field>
+	<field name="total" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="total"/>
+		<property name="com.jaspersoft.studio.field.label" value="total"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="orders"/>
+	</field>
+	<field name="cash" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="cash"/>
+		<property name="com.jaspersoft.studio.field.label" value="cash"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="orders"/>
+	</field>
+	<field name="balance" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="balance"/>
+		<property name="com.jaspersoft.studio.field.label" value="balance"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="orders"/>
+	</field>
+	<field name="no_of_products" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="no_of_products"/>
+		<property name="com.jaspersoft.studio.field.label" value="no_of_products"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="orders"/>
+	</field>
+	<field name="customer_id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="customer_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="customer_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="orders"/>
+	</field>
+	<field name="customer_email" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="customer_email"/>
+		<property name="com.jaspersoft.studio.field.label" value="customer_email"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="orders"/>
+	</field>
+	<background splitType="Stretch"/>
+	<title height="88" splitType="Stretch">
+		<element kind="rectangle" uuid="6588b401-7ce8-4942-912c-dea131188cd4" x="1" y="0" width="553" height="70" backcolor="#D2FACA"/>
+		<element kind="textField" uuid="3a2b8736-9af1-4caf-9142-86e82f1be436" x="470" y="34" width="84" height="16" pattern="HH:mm" bold="true" italic="true">
+			<expression><![CDATA[new java.util.Date()]]></expression>
+		</element>
+		<element kind="staticText" uuid="2fba0693-d93a-4354-923e-351981bb614e" x="235" y="55" width="89" height="20">
+			<text><![CDATA[TEL : 0769202319]]></text>
+		</element>
+		<element kind="textField" uuid="f41341a4-ffde-4574-946a-92babb9a94a0" x="470" y="4" width="84" height="16" pattern="MMMMM dd, yyyy" bold="true" italic="true">
+			<expression><![CDATA[new java.util.Date()]]></expression>
+		</element>
+		<element kind="staticText" uuid="2d50e9ef-e6a0-4251-8f71-81bff46310ae" x="152" y="0" width="270" height="30" fontSize="22.0" bold="true">
+			<text><![CDATA[Clothify Store (PVT) Ltd.]]></text>
+		</element>
+		<element kind="staticText" uuid="2b3a1bab-c00a-4e27-b793-43033bdfee83" x="196" y="34" width="179" height="16" fontSize="12.0" bold="true">
+			<text><![CDATA[No 12 Galle Road, Panadura.]]></text>
+		</element>
+		<element kind="rectangle" uuid="9d2f3fdc-4074-417e-bf1f-232583c34c0d" x="1" y="79" width="553" height="1" backcolor="#050505"/>
+	</title>
+	<pageHeader height="51" splitType="Stretch"/>
+	<columnHeader height="32" splitType="Stretch">
+		<element kind="rectangle" uuid="8948b5ea-fed8-48cb-a822-534cacc5bcbd" x="1" y="-40" width="553" height="24" backcolor="#0EB51F"/>
+		<element kind="staticText" uuid="705b6882-49bd-4409-a80f-fe3b791e87a3" x="215" y="-40" width="135" height="24" fontSize="16.0" bold="true">
+			<text><![CDATA[Order Details]]></text>
+		</element>
+		<element kind="staticText" uuid="c19b92ca-88f0-49a5-99a0-e52a4d8d34e1" x="24" y="0" width="56" height="30" bold="true">
+			<text><![CDATA[Order ID]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="4a1d38bf-637c-47c9-b0c5-ebcc9b5af212"/>
+		</element>
+		<element kind="staticText" uuid="679f345d-d298-4d1b-bfb5-fd6331384af3" x="80" y="0" width="71" height="30" bold="true">
+			<text><![CDATA[Date]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="89ba5cde-a5c6-40b9-b711-407552a3cf53"/>
+		</element>
+		<element kind="staticText" uuid="19cb9163-fc05-42a4-9f09-4db9bdd5ff92" x="151" y="0" width="37" height="30" bold="true">
+			<text><![CDATA[Time]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="8d33548f-5f8a-47da-ab5f-5a7fe2946264"/>
+		</element>
+		<element kind="staticText" uuid="6cca126e-affe-443e-8e01-8b69b6ccf5b6" x="188" y="0" width="47" height="30" bold="true">
+			<text><![CDATA[Total]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="2e576328-ece4-4612-aace-6739a4a3b8fe"/>
+		</element>
+		<element kind="staticText" uuid="c33b26d7-e045-4adb-a0fb-a9899ee458db" x="235" y="0" width="45" height="30" bold="true">
+			<text><![CDATA[Cash]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="d80ac10b-acc4-4a45-936f-a165e78846e4"/>
+		</element>
+		<element kind="staticText" uuid="e71d2e94-a7fe-4464-873c-134dcb9fe066" x="280" y="0" width="61" height="30" bold="true" hTextAlign="Center">
+			<text><![CDATA[Balance]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="a8728d6a-85b1-490f-bbca-d5ebf6a17848"/>
+		</element>
+		<element kind="staticText" uuid="47dd3b3d-a622-4356-aa50-3d6586d404ff" x="341" y="0" width="48" height="30" bold="true" hTextAlign="Center">
+			<text><![CDATA[No of products]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="7367c91e-13c8-431c-8b8a-e9127fbe0b25"/>
+		</element>
+		<element kind="staticText" uuid="1f572ca5-e50d-4106-8b6e-7db6a1ea4574" x="389" y="0" width="61" height="30" bold="true">
+			<text><![CDATA[Customer ID]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="11fbbb7b-b7f2-4a14-988b-a599457badf8"/>
+		</element>
+		<element kind="staticText" uuid="3a608b41-5eb8-4b92-99b0-406dffc5a122" x="450" y="0" width="105" height="30" bold="true">
+			<text><![CDATA[Customer Email]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="a21b031f-aca4-4d24-89e7-f1292f98dfca"/>
+		</element>
+		<element kind="staticText" uuid="a496e8c1-a618-48b1-a57d-8318777c8c1b" x="0" y="0" width="24" height="30" bold="true">
+			<text><![CDATA[No]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="4a1d38bf-637c-47c9-b0c5-ebcc9b5af212"/>
+		</element>
+	</columnHeader>
+	<detail>
+		<band height="30" splitType="Stretch">
+			<element kind="textField" uuid="e3830fe0-fab3-4cfa-931a-20ac09c895ea" x="24" y="0" width="56" height="30">
+				<expression><![CDATA[$F{order_id}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="4a1d38bf-637c-47c9-b0c5-ebcc9b5af212"/>
+			</element>
+			<element kind="textField" uuid="12d1f932-f246-4f6f-9d41-c02e3c4a05d8" x="80" y="0" width="71" height="30" pattern="MM/dd/yyyy">
+				<expression><![CDATA[$F{date}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="89ba5cde-a5c6-40b9-b711-407552a3cf53"/>
+			</element>
+			<element kind="textField" uuid="f0a4464d-00b2-4f05-8747-0344814fd636" x="151" y="0" width="37" height="30" pattern="HH:mm">
+				<expression><![CDATA[$F{time}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="8d33548f-5f8a-47da-ab5f-5a7fe2946264"/>
+			</element>
+			<element kind="textField" uuid="85c7202e-928f-4906-b5c4-2b0ebced98ab" x="188" y="0" width="47" height="30">
+				<expression><![CDATA[$F{total}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="2e576328-ece4-4612-aace-6739a4a3b8fe"/>
+			</element>
+			<element kind="textField" uuid="04ac16ef-77f7-479e-bd65-06d9901c7a1d" x="235" y="0" width="45" height="30">
+				<expression><![CDATA[$F{cash}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="d80ac10b-acc4-4a45-936f-a165e78846e4"/>
+			</element>
+			<element kind="textField" uuid="ecaeb96d-67a4-4bbe-ba4d-e78743d084e1" x="280" y="0" width="61" height="30" hTextAlign="Center">
+				<expression><![CDATA[$F{balance}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="a8728d6a-85b1-490f-bbca-d5ebf6a17848"/>
+			</element>
+			<element kind="textField" uuid="fb095523-c67f-4b6b-aa6e-fc6a685f520d" x="341" y="0" width="48" height="30" hTextAlign="Left">
+				<expression><![CDATA[$F{no_of_products}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="7367c91e-13c8-431c-8b8a-e9127fbe0b25"/>
+			</element>
+			<element kind="textField" uuid="337f8fd5-68c3-42ee-8b4c-2586c9434bc1" x="389" y="0" width="61" height="30">
+				<expression><![CDATA[$F{customer_id}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="11fbbb7b-b7f2-4a14-988b-a599457badf8"/>
+			</element>
+			<element kind="textField" uuid="1ed65837-3fa2-4bcb-b8fe-bd6f3bf392a1" x="450" y="0" width="105" height="30">
+				<expression><![CDATA[$F{customer_email}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="a21b031f-aca4-4d24-89e7-f1292f98dfca"/>
+			</element>
+			<element kind="textField" uuid="ecd8172d-b90f-4517-bdf9-e5d416a6ca9d" x="0" y="0" width="24" height="30">
+				<expression><![CDATA[$V{REPORT_COUNT}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="4a1d38bf-637c-47c9-b0c5-ebcc9b5af212"/>
+			</element>
+		</band>
+	</detail>
+	<columnFooter height="45" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch">
+		<element kind="textField" uuid="4ff1ecd9-4855-4d49-a21f-6a2b49f7f4cc" x="547" y="23" width="20" height="30">
+			<expression><![CDATA[$V{PAGE_NUMBER}]]></expression>
+		</element>
+	</pageFooter>
+	<summary height="42" splitType="Stretch"/>
+</jasperReport>

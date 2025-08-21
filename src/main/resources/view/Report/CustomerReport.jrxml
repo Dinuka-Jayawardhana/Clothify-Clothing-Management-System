@@ -1,0 +1,186 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="CustomerReport" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="79a1a6d9-37c2-41cb-9d1e-dddd8b99d22d">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="New Data Adapter (3)"/>
+	<style name="Table_TH" mode="Opaque" backcolor="#F0F8FF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<style name="Table_CH" mode="Opaque" backcolor="#BFE1FF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<style name="Table_TD" mode="Opaque" backcolor="#FFFFFF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<query language="SQL"><![CDATA[select*from orders]]></query>
+	<field name="order_id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="order_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="order_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="orders"/>
+	</field>
+	<field name="date" class="java.sql.Date">
+		<property name="com.jaspersoft.studio.field.name" value="date"/>
+		<property name="com.jaspersoft.studio.field.label" value="date"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="orders"/>
+	</field>
+	<field name="time" class="java.sql.Time">
+		<property name="com.jaspersoft.studio.field.name" value="time"/>
+		<property name="com.jaspersoft.studio.field.label" value="time"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="orders"/>
+	</field>
+	<field name="total" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="total"/>
+		<property name="com.jaspersoft.studio.field.label" value="total"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="orders"/>
+	</field>
+	<field name="cash" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="cash"/>
+		<property name="com.jaspersoft.studio.field.label" value="cash"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="orders"/>
+	</field>
+	<field name="balance" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="balance"/>
+		<property name="com.jaspersoft.studio.field.label" value="balance"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="orders"/>
+	</field>
+	<field name="no_of_products" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="no_of_products"/>
+		<property name="com.jaspersoft.studio.field.label" value="no_of_products"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="orders"/>
+	</field>
+	<field name="customer_id" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="customer_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="customer_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="orders"/>
+	</field>
+	<field name="customer_email" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="customer_email"/>
+		<property name="com.jaspersoft.studio.field.label" value="customer_email"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="orders"/>
+	</field>
+	<variable name="SerialNo" incrementType="Report" class="java.lang.Integer">
+		<expression><![CDATA[$V{SerialNo} + 1]]></expression>
+		<initialValueExpression><![CDATA[0]]></initialValueExpression>
+	</variable>
+	<background splitType="Stretch"/>
+	<title height="87" splitType="Stretch">
+		<element kind="rectangle" uuid="99184115-b3c1-4c9c-91ca-53b6659a20a3" x="1" y="0" width="553" height="70" backcolor="#D2FACA"/>
+		<element kind="staticText" uuid="9e9df458-48b8-42d0-9edb-02e5baae36d3" x="152" y="0" width="270" height="30" fontSize="22.0" bold="true">
+			<text><![CDATA[Clothify Store (PVT) Ltd.]]></text>
+		</element>
+		<element kind="staticText" uuid="213ca662-6dbe-452b-9df7-3694d7f39987" x="196" y="34" width="179" height="16" fontSize="12.0" bold="true">
+			<text><![CDATA[No 12 Galle Road, Panadura.]]></text>
+		</element>
+		<element kind="textField" uuid="93a70643-c78e-4270-97f7-f5749531c259" x="470" y="4" width="84" height="16" pattern="MMMMM dd, yyyy" bold="true" italic="true">
+			<expression><![CDATA[new java.util.Date()]]></expression>
+		</element>
+		<element kind="textField" uuid="26c1668b-5a84-49c0-97e2-6d0b822939ae" x="470" y="34" width="84" height="16" pattern="HH:mm" bold="true" italic="true">
+			<expression><![CDATA[new java.util.Date()]]></expression>
+		</element>
+		<element kind="staticText" uuid="3cff03b8-8795-480c-a3a0-cb59742f9f37" x="235" y="55" width="89" height="20">
+			<text><![CDATA[TEL : 0769202319]]></text>
+		</element>
+		<element kind="rectangle" uuid="73b3fff7-d947-4cea-90a9-895a1a7fd62c" x="1" y="77" width="553" height="1" backcolor="#050505"/>
+	</title>
+	<pageHeader height="56" splitType="Stretch">
+		<element kind="rectangle" uuid="545820b7-1237-4297-8a11-9100873aecec" x="1" y="6" width="553" height="24" backcolor="#0EB51F"/>
+		<element kind="staticText" uuid="b04b977b-87b9-44d8-aea9-814fb52090ee" x="215" y="6" width="135" height="24" fontSize="16.0" bold="true">
+			<text><![CDATA[Customer Details]]></text>
+		</element>
+	</pageHeader>
+	<columnHeader height="28" splitType="Stretch">
+		<element kind="staticText" uuid="edfd34cb-e71c-4f4e-a705-de344390e4f7" x="224" y="4" width="100" height="20" backcolor="#D6D6D6" fontSize="12.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Phone Number]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="760a49fc-a17f-425c-9024-a7aa71ed4714"/>
+			<box>
+				<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="a4b67b16-0261-4cad-ae01-c08f99600485" x="324" y="4" width="100" height="20" backcolor="#D6D6D6" fontSize="12.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Email]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="c17dfb68-e565-46b2-b6b0-e3bdbd316838"/>
+			<box>
+				<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="91206dae-8fb8-4f36-ac9b-5ec23b234cae" x="124" y="4" width="100" height="20" backcolor="#D6D6D6" fontSize="12.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[No]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="8709a40c-442d-467b-94a6-c21fa22f666b"/>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<box>
+				<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+			</box>
+		</element>
+	</columnHeader>
+	<detail>
+		<band height="22" splitType="Stretch">
+			<element kind="textField" uuid="59f8dc98-e2ee-4b18-b3b2-37e7d24df7a1" x="224" y="0" width="100" height="20" hTextAlign="Center">
+				<expression><![CDATA[$F{customer_id}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="760a49fc-a17f-425c-9024-a7aa71ed4714"/>
+				<property name="com.jaspersoft.studio.unit.x" value="px"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="ba189867-3ad9-4645-b137-8bc597362c73" x="324" y="0" width="100" height="20" hTextAlign="Center">
+				<expression><![CDATA[$F{customer_email}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="c17dfb68-e565-46b2-b6b0-e3bdbd316838"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="eae0d341-04a5-4e53-a831-ed6ccb0ee9b4" x="124" y="0" width="100" height="20" hTextAlign="Center">
+				<expression><![CDATA[$V{SerialNo}
+]]></expression>
+				<property name="com.jaspersoft.studio.unit.x" value="px"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+			</element>
+			<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.FreeLayout"/>
+		</band>
+	</detail>
+	<columnFooter height="57" splitType="Stretch"/>
+	<pageFooter height="68" splitType="Stretch">
+		<element kind="textField" uuid="180a59c0-14d2-4547-b2d9-b12b8ba544d8" x="520" y="38" width="55" height="30">
+			<expression><![CDATA[$V{PAGE_NUMBER}]]></expression>
+		</element>
+	</pageFooter>
+	<summary height="42" splitType="Stretch"/>
+</jasperReport>
